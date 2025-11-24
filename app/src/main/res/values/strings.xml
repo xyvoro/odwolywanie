@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">odwolywanie</string>
+    <string name="error_message">Wystąpił nieoczekiwany błąd. Spróbuj ponownie.</string>
+</resources>
